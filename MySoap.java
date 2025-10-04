@@ -7,4 +7,7 @@ class MySoap {
     public void payment(){
         System.out.println("Akshad");
     }
+    public void notifyUser(){
+        System.out.println("abkd");
+    }
 }
