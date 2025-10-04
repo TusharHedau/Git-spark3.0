@@ -2,9 +2,9 @@ class MySoap {
     public static void main(String[] args) {
         System.out.println("KAISE HO?");
         MySoap s = new MySoap();
-        s.m1();
+        s.payment();
     }
-    public void m1(){
+    public void payment(){
         System.out.println("Akshad");
     }
 }
